@@ -8,3 +8,5 @@ This project models individual human perceptions of Artificial Intelligence as w
    ```bash
    python3 -m venv venv
    source venv/bin/activate   # On Windows: venv\Scripts\activate
+
+   #Off Campus code J98KMF
